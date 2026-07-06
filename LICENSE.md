@@ -1,4 +1,4 @@
-
+Enhance your StrongVPN experience with advanced StrongVPN Client | custom-configurations + tracker-blocker, the #1 client. Includes custom-configurations and tracker-blocker for a
 
 
 
